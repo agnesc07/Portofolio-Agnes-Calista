@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finding which network areas to fix first | Agnes Calista</title>
+<meta name="description" content="A Pareto analysis of nearly 28,000 map areas that narrowed the list to busy places with weak signal.">
+<meta property="og:title" content="Finding which network areas to fix first | Agnes Calista">
+<meta property="og:description" content="A Pareto analysis of nearly 28,000 map areas that narrowed the list to busy places with weak signal.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="navy"><div class="wrap top">
+<a class="name" href="../index.html">Agnes Calista</a>
+<nav aria-label="Main"><a href="../index.html#experience">Experience</a><a href="../index.html#internships">Internships</a><a href="../index.html#university">University</a><a href="#contact">Contact</a></nav>
+</div>
+<div class="wrap lead"><h1>Finding which network areas to fix first</h1><p>A network team can’t improve every area at once. This analysis looked for the places where many people are affected and the signal is poor.</p>
+<dl class="facts"><div><dt>Role</dt><dd>Data Analyst Intern, Telkomsel</dd></div><div><dt>When</dt><dd>September – December 2024</dd></div><div><dt>Tools</dt><dd>Python, Pareto analysis, QGIS</dd></div></dl></div></header>
+<main class="wrap case">
+<figure><div class="fig"><svg viewBox="0 0 640 400" role="img" aria-label="Cumulative traffic curve: 31.5 percent of areas carry 80 percent of traffic" preserveAspectRatio="xMidYMid meet"><path d="M70.0 340.0C101.2 222.4 153.2 155.20000000000002 233.8 116.0L233.8 340.0Z" fill="#ffb8cd" opacity=".25"/><path d="M70.0 340.0H590.0" stroke="#46609a" stroke-width="1.5"/><path d="M70.0 340.0C101.2 222.4 153.2 155.20000000000002 233.8 116.0S444.40000000000003 65.60000000000002 590.0 60.0" fill="none" stroke="#8fb0ff" stroke-width="3"/><path d="M233.8 340.0V116.0" stroke="#ffb8cd" stroke-width="1.5" stroke-dasharray="4 5"/><circle cx="233.8" cy="116.0" r="7" fill="#ffb8cd"/><g font-family="Hanken Grotesk,system-ui,sans-serif" font-size="19" fill="#ffffff"><text x="251.8" y="150.0" font-weight="600">80% of traffic</text><text x="251.8" y="180.0">from 31.5% of areas</text><text x="590.0" y="370" text-anchor="end" fill="#c9d6f3" font-size="17">Areas, busiest first</text></g></svg></div><figcaption class="soft small">The marked point comes from the analysis. The shape of the curve is schematic.</figcaption></figure>
+<div class="body">
+<section><h2>Data</h2><div><p>One week of network measurements: 27,831 records by geohash, a small rectangular map cell. I cleaned the data and explored how traffic, signal strength and throughput relate.</p></div></section>
+<section><h2>Narrowing it down</h2><div><ol><li>Rank areas by traffic. <mark>31.5% of them carried 80% of the total volume</mark>.</li><li>Keep the busy areas with weak signal, defined as RSRP below −103 dBm.</li><li>Map the remaining areas in QGIS, next to existing sites, to see where a fix is practical.</li></ol></div></section>
+<section><h2>Result</h2><div><p>The first pass left a <mark>shortlist of 44 areas</mark> out of more than 27,000. When newer data arrived I repeated the analysis and compared both periods to see which areas stayed on the list.</p></div></section>
+<section><h2>Going further</h2><div><p>For areas outside the high-traffic group, I used <mark>inverse regression</mark> to estimate the throughput, device count and signal strength they would need to reach the same traffic threshold.</p></div></section>
+</div>
+<div class="next"><a href="../index.html#internships">All internship projects</a><a href="volume-forecast.html">Next: Forecasting data volume for 15 months</a></div>
+</main>
+<footer id="contact"><div class="contact band"><div class="wrap reach">
+<div><h2>Get in touch</h2>
+<p>Have a question about my work, or a data role to talk about? I’d be glad to hear from you.</p></div>
+<ul>
+<li><a href="mailto:agnescalista08623@gmail.com"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><b>Email</b>agnescalista08623@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/agnes-calista/"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 7.6v.1M12 16v-5M12 13.2c0-1.4 1-2.2 2.1-2.2S16 11.700 16 13.200V16"/></svg></span><span><b>LinkedIn</b>agnes-calista</span></a></li>
+<li><a href="https://github.com/agnesc07"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.500 5l-3 14"/></svg></span><span><b>GitHub</b>agnesc07</span></a></li>
+<li><a href="../assets/Agnes-Calista-CV.pdf"><span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></svg></span><span><b>CV</b>Open the PDF</span></a></li>
+</ul>
+</div></div>
+<div class="navy"><p class="wrap end">© 2026 Agnes Calista</p></div></footer>
+</body>
+</html>
